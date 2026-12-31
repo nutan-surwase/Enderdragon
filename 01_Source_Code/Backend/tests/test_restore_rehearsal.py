@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from backend.restore_rehearsal import (
+from restore_rehearsal import (
     FORMAT, RestoreEvidenceError, validate_restore_evidence,
     validate_restore_evidence_file,
 )

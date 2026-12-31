@@ -12,7 +12,8 @@ From `01_Source_Code/Backend`:
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-uvicorn main:app --reload
+Copy-Item .env.example .env
+uvicorn main:app --reload --env-file .env
 ```
 
 API documentation: http://127.0.0.1:8000/docs
@@ -38,3 +39,7 @@ Review `01_Source_Code/Backend/.env.example`. Create a local `.env` file in the 
 
 ### Staff Quick Demo Login
 For a controlled local demonstration, set the environment variable before starting the backend. In PowerShell, run `$env:CIVICRESOLVE_DEMO_LOGIN_ENABLED="1"` in the same terminal, then start Uvicorn. The role-aware Quick Demo button opens the Citizen Demo Portal, Department Officer Portal, or Supervisor Portal according to the selected role. The officer demo workspace is scoped to the selected department. Keep this setting disabled in production. The personal supervisor login email/password settings are not used by the demo login flow.
+
+
+## Tests
+From `01_Source_Code/Backend`: `pip install -r requirements-dev.txt` then `python -m pytest`.

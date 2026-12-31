@@ -4,9 +4,9 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def test_dashboard_does_not_describe_implemented_sla_estimator_as_placeholder():
-    app_js = (ROOT / "frontend" / "app.js").read_text(encoding="utf-8")
-    translations = (ROOT / "frontend" / "translations.js").read_text(encoding="utf-8")
-    html = (ROOT / "frontend" / "index.html").read_text(encoding="utf-8")
+    app_js = (ROOT / "Frontend" / "app.js").read_text(encoding="utf-8")
+    translations = (ROOT / "Frontend" / "translations.js").read_text(encoding="utf-8")
+    html = (ROOT / "Frontend" / "index.html").read_text(encoding="utf-8")
 
     stale_claims = (
         "This starter implementation shows SLA configuration and watchlist placeholders.",
